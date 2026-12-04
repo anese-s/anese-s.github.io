@@ -15,8 +15,9 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 400;
   font-style: normal;
 }
-
-h1{color: #062E4B;font-size: 36px;}
+/* Custom styles for all <h1> elements */
+h1{color: #062E4B;font-size: 36px;letter-spacing: 2px;text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.15);
+}
 p{color: #800000;
     font-size: 18px;
     margin-right: 200px;
@@ -24,7 +25,10 @@ p{color: #800000;
 }
 
 a{padding: 5px; border: 1px solid #5D89BA;background-color: #5D89BA; border-radius: 5px; color: #FAF7ED; text-decoration: none;}
-h2{color: #5D89BA;font-size: 24px;}
+/* Custom styles for all <h2> elements */
+h2{color: #5D89BA;font-size: 24px;
+text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.15);
+}
 h3{color: #5D89BA;font-size: 24px;}
 h4{color: #5D89BA;font-size: 24px;}
 h5{color: #5D89BA;font-size: 24px;}
@@ -490,4 +494,13 @@ color: #800020;
         padding: 10px;
         font-size: 14px;
     }
+}
+/* Footer icon hover animation */
+footer img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+footer img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 5px #5D89BA);
 }
