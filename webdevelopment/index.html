@@ -1,8 +1,8 @@
 <!-- 
   Name: Anese Daniel
-  Date: September 11th, 2026
+  Date: December 7th, 2026
   Course: Web Development
-  Description: My starter template for the web development project.
+  Description: Welcome to my personal portfolio website.
 -->
 <!DOCTYPE html>
 <html lang="en">
@@ -12,14 +12,26 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="nav.css"> <!-- Link to navigation CSS file -->
 <link href="https://fonts.googleapis.com/css2?family=Chango&family=Marko+One&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body> <!-- Body content goes here -->
     <header>
     <nav>
-         <img src="logo.png" alt="Your Site Logo" class="logopng"> 
+         <img src="logo.png" alt="Your Site Logo" class="logopng">
+<input type="checkbox" id="menu-toggle" class="menu-toggle">
+<label for="menu-toggle" class="hamburger">☰</label> 
 <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+    <li class="dropdown">
+    <button class="dropbtn" type="button">Portfolio ▼</button>
+    <ul class="dropdown-content">
+        <li><a href="portfolio.html">All Projects</a></li>
+        <li><a href="portfolio.html#spread">Spread</a></li>
+        <li><a href="portfolio.html#poster">Campaign</a></li>
+        <li><a href="portfolio.html#branding">Branding</a></li>
+        <li><a href="portfolio.html#digital">Promotion</a></li>
+    </ul>
+</li>
     <li><a href="about.html">About Me</a></li>
 
     <!-- Dropdown Menu -->
@@ -37,7 +49,7 @@
         <h1>The Place Where Creativity Meets Inspiration</h1>
 
         <blockquote>
-           Welcome to my portfolio page. I'm Anese Daniel, I specialize in bringing fun and vibrant
+           Welcome to my portfolio page,I'm Anese Daniel, I specialize in bringing fun and vibrant
             energy into my work that connects with a wide audience.
         </blockquote>
         <a href="portfolio.html" class="hero-button"> View My Work
@@ -45,8 +57,8 @@
      </section>
 <h3>My Purpose</h3>
 <p>
-I started creating art as a child because I loved having a visual picture of the
-world I was creating in my head and also falling in love with the reactions others would
+I started creating art as a child because I loved having a visual picture to the
+world I was creating in my head and also falling in love with the reaction’s others would
 have when I created works for them. My vision is to incorporate the love of the world and
 humanity into all my work. I wish to create works that inspire people to create and spread
 feelings of hope and unity to each other. My faith plays a big part in why I choose to create
