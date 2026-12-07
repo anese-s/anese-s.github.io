@@ -338,8 +338,8 @@ color: #800020;
     footer {
         flex-wrap: wrap;
     }
-}
-.about-grid {
+    /* About Page Grid Layout */
+    .about-grid {
     display: grid;
     grid-template-columns: 35% 1fr;
     gap: 30px;
@@ -350,6 +350,8 @@ color: #800020;
 .about-video {
     grid-column: 1 / -1;
 }
+}
+
 /* Education Section for mobile about page */
 @media screen and (max-width: 1024px) {
     .about-grid,
