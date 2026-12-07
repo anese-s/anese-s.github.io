@@ -1,34 +1,39 @@
 <!-- 
   Name: Anese Daniel
-  Date: September 11th, 2026
+  Date: December 7th, 2026
   Course: Web Development
-  Description: My starter template for the web development project.
--->
-<!-- 
-  Name: Anese Daniel
-  Date: September 11th, 2026
-  Course: Web Development
-  Description: My starter template for the web development project.
+  Description: Contact information and form for visitors to get in touch.
 -->
 <!DOCTYPE html>
 <html lang="en">
 <head><!-- logo and navigation will go here -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>my starter template</title>
+    <title>Contact Me</title>
     <link rel="stylesheet" href="style.css"> <!-- Link to external CSS file -->
     <link rel="stylesheet" href="nav.css"> <!-- Link to navigation CSS file -->
-    <link href="https://fonts.googleapis.com/css2?family=Chango&family=Marko+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <header>
     <nav>
-         <img src="logo.png" alt="Your Site Logo" class="logopng"> 
+         <img src="logo.png" alt="Your Site Logo" class="logopng">         
+         <input type="checkbox" id="menu-toggle" class="menu-toggle">
+<label for="menu-toggle" class="hamburger">&#9776;</label>
            <ul>
     <li><a href="index.html">Home</a></li>
-    <li><a href="portfolio.html">Portfolio</a></li>
+<li class="dropdown">
+    <button class="dropbtn" type="button">Portfolio ▼</button>
+    <ul class="dropdown-content">
+        <li><a href="portfolio.html">All Projects</a></li>
+        <li><a href="portfolio.html#spread">Spread</a></li>
+        <li><a href="portfolio.html#poster">Campaign</a></li>
+        <li><a href="portfolio.html#branding">Branding</a></li>
+        <li><a href="portfolio.html#digital">Promotion</a></li>
+    </ul>
+</li>
     <li><a href="about.html">About Me</a></li>
-    <li><a href="contact.html">Contact</a></li>
+  
 
     <!-- Dropdown Menu -->
     <li class="dropdown">
@@ -36,6 +41,7 @@
             More ▼
         </button>
         <ul class="dropdown-content">
+              <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
             <li><a href="Reflection.html">Reflection</a></li>
         </ul>
     </li>
